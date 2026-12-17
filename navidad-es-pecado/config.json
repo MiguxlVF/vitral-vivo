@@ -1,0 +1,264 @@
+{
+  "title": "¿Celebrar Navidad es pecado?",
+  "cta": "Dime en los comentarios qué piensas y sígueme para la próxima historia",
+  "src": "assets/narracion-raw.mp3",
+  "music": "assets/musica/silent-night.mp3",
+  "off": 0.6,
+  "captions": "kinetic",
+  "duration": 90,
+  "mid_verses": [
+    {
+      "after": 17,
+      "voice": "assets/versiculo-romanos.mp3",
+      "gain": 1.3,
+      "ref": "ROMANOS 14:5-6",
+      "text": "«Cada uno esté plenamente convencido en su propia mente. El que hace caso del día, lo hace para el Señor; y el que no hace caso del día, para el Señor no lo hace»"
+    },
+    {
+      "after": 34,
+      "voice": "assets/versiculo-lucas.mp3",
+      "gain": 1.3,
+      "ref": "LUCAS 2:11",
+      "text": "«Que os ha nacido hoy, en la ciudad de David, un Salvador, que es Cristo el Señor»"
+    }
+  ],
+  "shots": [
+    [
+      "s2",
+      4
+    ],
+    [
+      "s3",
+      10
+    ],
+    [
+      "s4",
+      15
+    ],
+    [
+      "s5",
+      "mv1"
+    ],
+    [
+      "s6",
+      18
+    ],
+    [
+      "s7",
+      25
+    ],
+    [
+      "s8",
+      30
+    ],
+    [
+      "s9",
+      "mv2"
+    ],
+    [
+      "s10",
+      35
+    ]
+  ],
+  "groups": [
+    [
+      "¿Celebrar Navidad",
+      2
+    ],
+    [
+      "es *pecado?*",
+      2
+    ],
+    [
+      "Muchos creyentes",
+      2
+    ],
+    [
+      "dicen que *sí.*",
+      3
+    ],
+    [
+      "Dicen que el *25*",
+      4
+    ],
+    [
+      "de diciembre viene",
+      3
+    ],
+    [
+      "de fiestas *paganas,*",
+      3
+    ],
+    [
+      "y que hoy la Navidad",
+      5
+    ],
+    [
+      "es más *centro comercial*",
+      4
+    ],
+    [
+      "que *pesebre.*",
+      2
+    ],
+    [
+      "Y en algo tienen razón:",
+      5
+    ],
+    [
+      "nadie sabe la *fecha exacta*",
+      5
+    ],
+    [
+      "en que nació Jesús,",
+      4
+    ],
+    [
+      "y las compras pueden",
+      4
+    ],
+    [
+      "*robarte el sentido.*",
+      3
+    ],
+    [
+      "Pero la Biblia no te pide",
+      6
+    ],
+    [
+      "adivinar una fecha.",
+      3
+    ],
+    [
+      "Te mira *el corazón.*",
+      4
+    ],
+    [
+      "Si ese día apartas tiempo",
+      5
+    ],
+    [
+      "para agradecer",
+      2
+    ],
+    [
+      "que Dios se hizo *hombre,*",
+      4
+    ],
+    [
+      "no pecas: *lo honras.*",
+      4
+    ],
+    [
+      "Y si tu hermano",
+      4
+    ],
+    [
+      "prefiere no celebrarla,",
+      3
+    ],
+    [
+      "*no lo juzgues.*",
+      3
+    ],
+    [
+      "Lo triste sería",
+      3
+    ],
+    [
+      "hacer la fiesta",
+      3
+    ],
+    [
+      "sin *el festejado:*",
+      3
+    ],
+    [
+      "llenar la mesa",
+      3
+    ],
+    [
+      "y dejar a *Jesús afuera.*",
+      5
+    ],
+    [
+      "Esa noche en *Belén,*",
+      4
+    ],
+    [
+      "un *ángel* les dio",
+      4
+    ],
+    [
+      "a unos pastores",
+      3
+    ],
+    [
+      "la *mejor noticia*",
+      3
+    ],
+    [
+      "de la historia:",
+      3
+    ],
+    [
+      "Que esta Navidad",
+      3
+    ],
+    [
+      "no falte *Él* en tu casa.",
+      6
+    ],
+    [
+      "Entonces,",
+      1
+    ],
+    [
+      "*¿celebrar Navidad*",
+      2
+    ],
+    [
+      "*es pecado?*",
+      2
+    ],
+    [
+      "Dime en los *comentarios*",
+      4
+    ],
+    [
+      "qué piensas.",
+      2
+    ],
+    [
+      "*Mándaselo* a alguien",
+      3
+    ],
+    [
+      "que todavía no sabe",
+      4
+    ],
+    [
+      "si armar el árbol,",
+      4
+    ],
+    [
+      "y *sígueme*",
+      2
+    ],
+    [
+      "para no perderte",
+      3
+    ],
+    [
+      "la *próxima historia*",
+      3
+    ],
+    [
+      "de la Biblia.",
+      3
+    ]
+  ],
+  "output": "es-pecado-celebrar-navidad-v2",
+  "end_hold": 4.5,
+  "follow": true
+}
