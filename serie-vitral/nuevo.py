@@ -16,10 +16,11 @@ dst = os.path.join(os.path.dirname(HERE), slug)
 if os.path.exists(dst):
     sys.exit(f"{dst} already exists")
 os.makedirs(os.path.join(dst, "assets", "musica"))
-for f in ("hyperframes.json", "CLAUDE.md"):
+for f in ("hyperframes.json", "guion.md", "scene.js"):
     shutil.copy(os.path.join(HERE, "plantilla", f), dst)
-for f in ("guion.md", "scene.js"):
-    shutil.copy(os.path.join(HERE, "plantilla", f), dst)
+# HyperFrames' own agent notes (written by `npx hyperframes init`, not part of this repo): copied only when present
+if os.path.exists(os.path.join(HERE, "plantilla", "CLAUDE.md")):
+    shutil.copy(os.path.join(HERE, "plantilla", "CLAUDE.md"), dst)
 w = lambda name, data: io.open(os.path.join(dst, name), "w", encoding="utf-8").write(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 v = "hyperframes@0.9.91"
 w("package.json", {"name": slug, "private": True, "type": "module",

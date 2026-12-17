@@ -43,7 +43,7 @@ El reel es una composición [HyperFrames](https://hyperframes.heygen.com) (HTML 
 
 ## Qué no está aquí
 
-Narraciones, música, videos finales y el logo del canal quedan fuera: tienen licencias o derechos propios. `serie-vitral/nuevo.py` copia también un `plantilla/CLAUDE.md`, que es el archivo que genera `npx hyperframes init`; para usarlo, créalo con ese comando y ponlo en `serie-vitral/plantilla/`.
+Las narraciones, la música y los videos finales no están en el repo porque tienen sus propias licencias o derechos. `serie-vitral/avatar.png` es el logo del canal (una cruz con rayos dorados) y aparece en el botón de seguir.
 
 ## Licencia
 
